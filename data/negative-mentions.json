@@ -1,21 +1,12 @@
 {
-  "lastScanned": "2026-11-29T05:34:57Z",
-  "newCount": 1,
+  "lastScanned": "2026-11-30T05:32:43Z",
+  "newCount": 0,
   "mentions": [
-    {
-      "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "Forum post questioning King bearing problems",
-      "snippet": "Poster asks whether King bearing problems are isolated or widespread, says their own engine had a problem caught before it failed; one reply says 'Everytime those King bearings are not good.' Single anecdotal opinion.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "low",
-      "isNew": true
-    },
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: poster says King main thrust bearings made since 2024 may have a free-spread problem and a machinist judged his out of spec; he also concedes many people have likely used them without trouble.",
+      "snippet": "Buyer-warning thread: a builder reportedly found King main thrust bearings made since 2024 out of spec on free spread, which could leave them loose in the bore; the poster also notes many people have used them without problems.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
@@ -27,7 +18,7 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Nissan VG30DETT owner reports premature failure of King main bearings: cap-side mains 2 and 3 failed, two others worn. Single build, cause not established.",
+      "snippet": "Single owner reports premature failure of King main bearings in a Nissan VG30DETT (caps 2 and 3 failed, 1 and 4 worn); cause not stated, owner awaiting a reply from King.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -39,7 +30,7 @@
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Availability complaint: poster says King 6-bolt bearings are effectively unavailable; a reply disputes it, saying King just has odd production runs.",
+      "snippet": "Thread complaining that King 6-bolt DSM bearings are effectively unavailable; another member says they still turn up. Availability gripe, not a quality defect.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
