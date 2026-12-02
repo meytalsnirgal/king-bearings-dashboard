@@ -1,35 +1,26 @@
 {
-  "lastScanned": "2026-12-01T05:33:25Z",
-  "newCount": 1,
+  "lastScanned": "2026-12-02T05:32:51Z",
+  "newCount": 0,
   "mentions": [
-    {
-      "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "Jalopy Journal forum post on King main bearings",
-      "snippet": "A builder describes repeated trouble with King main bearings and asks if it is bad luck or a wider issue; another poster says King bearings were 'not good' every time, while others note many racers use them. Problem was caught before a serious failure.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "medium",
-      "isNew": true
-    },
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Explicit buyer-warning thread: a user says King main thrust bearings made since 2024 have a free-spread problem, and a machinist judged his 2024 main out of spec. He notes many may have used them without trouble.",
+      "snippet": "Buyer-warning thread on 7.3 IDI: poster says King main thrust bearings made since 2024 were flagged out of spec (free spread) by a machinist; poster himself unsure it matters in practice, and a later member's measurements passed.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "high",
+      "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
-      "replyNote": "Read successfully (HTTP 200): 10 posts, still no King or official reply, no lock or resolved notice, newest post unchanged at 3 Jun 2026.",
-      "lastChecked": "2026-11-24"
+      "replyNote": "Read successfully (HTTP 200): still 10 posts, no King or official reply (OP only cites a call to King's tech line), not locked or resolved, newest post unchanged at 3 Jun 2026.",
+      "lastChecked": "2026-12-02"
     },
     {
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "A VG30DETT owner reports King XP main bearings failed prematurely (caps 2 and 3 failed, 1 and 4 worn); no cause identified in the snippet.",
+      "snippet": "Single builder reports premature bearing failure on a Nissan VG30DETT running King XP main bearings (M4104STDX); mains 1 and 4 showed wear, no root cause identified in the thread.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
-      "severity": "medium",
+      "severity": "low",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "First reply check, read successfully (HTTP 200): 4 posts, none from King or an official rep, original poster says King has been contacted and is awaiting reply; thread open, no post dates visible.",
@@ -39,7 +30,7 @@
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Availability complaint claiming King bearings are effectively unavailable for DSM engines; a reply disputes it and another commenter suggests the opening post reads as AI-written.",
+      "snippet": "Complaint about availability rather than quality: a supplier post says King 6-bolt DSM bearings are effectively discontinued due to odd production runs and may return.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
