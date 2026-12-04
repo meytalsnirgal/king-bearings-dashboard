@@ -6,8 +6,8 @@
       "firstSeen": "2026-07-13",
       "source": "m5board.com",
       "replyStatus": "unreachable",
-      "replyNote": "Still 307-redirects to the tollbit.m5board.com mirror instead of serving thread content; redirect not followed.",
-      "lastChecked": "2026-11-26"
+      "replyNote": "Still 307-redirects to the tollbit.m5board.com mirror; redirect not followed, thread not read.",
+      "lastChecked": "2026-12-04"
     },
     {
       "url": "https://nastyz28.com/threads/got-a-set-of-king-si-bearings-with-a-defective-bearing-awesome.212498/",
@@ -30,8 +30,8 @@
       "firstSeen": "2026-07-13",
       "source": "460ford.com",
       "replyStatus": "unreachable",
-      "replyNote": "Still 307-redirects to the tollbit.460ford.com mirror instead of serving thread content; redirect not followed.",
-      "lastChecked": "2026-11-26"
+      "replyNote": "Still 307-redirects to the tollbit.460ford.com mirror; redirect not followed, thread not read.",
+      "lastChecked": "2026-12-04"
     },
     {
       "url": "https://www.racingjunk.com/forums/showthread.php?t=1289997",
@@ -177,7 +177,7 @@
       "source": "forums.nasioc.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; thread content has still never been read.",
-      "lastChecked": "2026-11-26"
+      "lastChecked": "2026-12-04"
     },
     {
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
@@ -186,6 +186,11 @@
       "replyStatus": "no-reply",
       "replyNote": "First reply check, read successfully (HTTP 200): 4 posts, none from King or an official rep, original poster says King has been contacted and is awaiting reply; thread open, no post dates visible.",
       "lastChecked": "2026-11-27"
+    },
+    {
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "firstSeen": "2026-12-04",
+      "source": "jalopyjournal.com"
     }
   ]
 }

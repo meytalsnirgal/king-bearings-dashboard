@@ -1,14 +1,23 @@
 {
-  "lastScanned": "2026-12-03T05:33:00Z",
-  "newCount": 0,
+  "lastScanned": "2026-12-04T05:32:51Z",
+  "newCount": 1,
   "mentions": [
+    {
+      "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "Jalopy Journal forum post on King bearings",
+      "snippet": "One owner says they had 'bad luck' with King bearings and asks whether the problems are isolated or widespread; the issue was caught before failure and the engine now runs well on the dyno.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "low",
+      "isNew": true
+    },
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: poster says King main thrust bearings made since 2024 may be out of spec on free spread and a machinist advised returning them; poster concedes many may have used them without problems.",
+      "snippet": "Explicit buyer-warning thread: poster relays a tech's claim that King main thrust bearings made since 2024 have out-of-spec free spread and advises returning them, though he concedes it may not matter in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "medium",
+      "severity": "high",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, no King or official reply (OP only cites a call to King's tech line), not locked or resolved, newest post unchanged at 3 Jun 2026.",
@@ -18,7 +27,7 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Single builder reports King XP main bearings 2 and 3 failed on the cap side on a Nissan VG30DETT; says King has been contacted and is awaiting a reply. Cause not established.",
+      "snippet": "Nissan VG30DETT owner reports King XP main bearings failed on caps 2 and 3, with wear on 1 and 4; single engine, cause not established.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -29,8 +38,8 @@
     {
       "date": "Unknown",
       "source": "dsmtuners.com",
-      "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Availability complaint, not a quality one: a supplier says King bearings for 6-bolt DSM engines are effectively unavailable; another poster says production is just irregular.",
+      "title": "Just call it what it is, King Bearings are no longer an option",
+      "snippet": "Thread claims King 6-bolt bearings are effectively unavailable; a supplier replies they are not discontinued but King production is erratic. An availability complaint, not a defect report.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
