@@ -1,21 +1,12 @@
 {
-  "lastScanned": "2026-12-04T05:32:51Z",
-  "newCount": 1,
+  "lastScanned": "2026-12-05T05:32:53Z",
+  "newCount": 0,
   "mentions": [
-    {
-      "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "Jalopy Journal forum post on King bearings",
-      "snippet": "One owner says they had 'bad luck' with King bearings and asks whether the problems are isolated or widespread; the issue was caught before failure and the engine now runs well on the dyno.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "low",
-      "isNew": true
-    },
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Explicit buyer-warning thread: poster relays a tech's claim that King main thrust bearings made since 2024 have out-of-spec free spread and advises returning them, though he concedes it may not matter in practice.",
+      "snippet": "Explicit buyer-warning thread: poster says a King main from a 2024-era batch measured out of spec on free spread and an engine builder he consulted would not use them, though he concedes it may not matter in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "high",
       "isNew": false,
@@ -32,14 +23,26 @@
       "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
-      "replyNote": "First reply check, read successfully (HTTP 200): 4 posts, none from King or an official rep, original poster says King has been contacted and is awaiting reply; thread open, no post dates visible.",
-      "lastChecked": "2026-11-27"
+      "replyNote": "Read successfully (HTTP 200): still 4 posts, none from King or an official rep (OP still says King contacted, awaiting reply); not locked or resolved.",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "Jalopy Journal forum post on King bearings",
+      "snippet": "Already-flagged post that came up again today in the spun/warning search; today's result gave no new detail and the page returned 403, so nothing new to add.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "low",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "First reply check returned HTTP 403 Forbidden; post content not read.",
+      "lastChecked": "2026-12-05"
     },
     {
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is, King Bearings are no longer an option",
-      "snippet": "Thread claims King 6-bolt bearings are effectively unavailable; a supplier replies they are not discontinued but King production is erratic. An availability complaint, not a defect report.",
+      "snippet": "Availability complaint: King 6-bolt bearings described as effectively unavailable, with a vendor noting King production is irregular. Not a defect report.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
