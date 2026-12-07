@@ -1,14 +1,14 @@
 {
-  "lastScanned": "2026-12-06T05:32:42Z",
+  "lastScanned": "2026-12-07T05:32:51Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: poster says King main thrust bearings made since 2024 (also sold as Engine Tech 7.3 IDI mains) may be out of spec on free spread, per one engine builder; poster concedes it may not matter in practice.",
+      "snippet": "Buyer-warning thread: poster says a builder's contact told him King main thrust bearings made since 2024 are out of spec on free spread and should be sent back; poster concedes many may have used them without problems.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "medium",
+      "severity": "high",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, no King or official reply (OP only cites a call to King's tech line), not locked or resolved, newest post unchanged at 3 Jun 2026.",
@@ -18,7 +18,7 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Nissan VG30DETT build with King XP M4104STDX mains: cap-side mains 2 and 3 failed at teardown, 1 and 4 worn; root cause (bearing vs install/lubrication) not established.",
+      "snippet": "Nissan VG30DETT build with King XP mains: cap-side mains 2 and 3 failed, 1 and 4 worn; cause not established in the thread.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -29,14 +29,26 @@
     {
       "date": "Unknown",
       "source": "dsmtuners.com",
-      "title": "Just call it what it is, King bearings are no longer an option",
-      "snippet": "Thread title declares King bearings no longer an option for DSM builds; related vendor post says 6-bolt King sets are effectively discontinued due to odd production, so this reads as an availability complaint.",
+      "title": "Just call it what it is---King Bearings are no longer an option",
+      "snippet": "Critical thread title about King 6-bolt bearing availability; the snippet frames it as discontinuation/odd production rather than a quality defect.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
-      "lastChecked": "2026-11-29"
+      "lastChecked": "2026-12-07"
+    },
+    {
+      "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "jalopyjournal.com forum post",
+      "snippet": "Surfaced again in today's spun/out-of-spec/WARNING search; already on file since 2026-12-04, and today's result showed no title or text to add.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "low",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "First reply check returned HTTP 403 Forbidden; post content not read.",
+      "lastChecked": "2026-12-05"
     }
   ]
 }
