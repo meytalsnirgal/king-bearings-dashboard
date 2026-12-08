@@ -1,12 +1,12 @@
 {
-  "lastScanned": "2026-12-07T05:32:51Z",
+  "lastScanned": "2026-12-08T05:33:09Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: poster says a builder's contact told him King main thrust bearings made since 2024 are out of spec on free spread and should be sent back; poster concedes many may have used them without problems.",
+      "snippet": "Buyer-warning thread: a user relays a builder's advice that King main thrust bearings made since 2024 are out of spec on free spread (also sold repackaged as Engine Tech 7.3 IDI mains); the poster notes it may not show up in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "high",
       "isNew": false,
@@ -18,7 +18,7 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Nissan VG30DETT build with King XP mains: cap-side mains 2 and 3 failed, 1 and 4 worn; cause not established in the thread.",
+      "snippet": "Nissan VG30DETT owner reports King XP main bearings failed at cap-side mains 2 and 3; cause not established, owner says King was contacted and a reply is awaited.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -28,27 +28,27 @@
     },
     {
       "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "Jalopy Journal forum post on King main bearings",
+      "snippet": "A builder says King main bearings repeatedly arrived with problems, including a wrong-size bearing inside a vacuum-packed set.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "medium",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "First reply check returned HTTP 403 Forbidden; post content not read.",
+      "lastChecked": "2026-12-05"
+    },
+    {
+      "date": "Unknown",
       "source": "dsmtuners.com",
-      "title": "Just call it what it is---King Bearings are no longer an option",
-      "snippet": "Critical thread title about King 6-bolt bearing availability; the snippet frames it as discontinuation/odd production rather than a quality defect.",
+      "title": "Just call it what it is - King Bearings are no longer an option",
+      "snippet": "Thread complains King bearings are effectively unavailable for DSM builds; a vendor says they are not technically discontinued but King has odd production. Availability complaint, not a defect report.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
       "lastChecked": "2026-12-07"
-    },
-    {
-      "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "jalopyjournal.com forum post",
-      "snippet": "Surfaced again in today's spun/out-of-spec/WARNING search; already on file since 2026-12-04, and today's result showed no title or text to add.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "low",
-      "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "First reply check returned HTTP 403 Forbidden; post content not read.",
-      "lastChecked": "2026-12-05"
     }
   ]
 }
