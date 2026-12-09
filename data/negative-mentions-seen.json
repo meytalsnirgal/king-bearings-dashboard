@@ -46,16 +46,16 @@
       "firstSeen": "2026-07-27",
       "source": "speed-talk.com",
       "replyStatus": "no-reply",
-      "replyNote": "Page 1 (15 of 33 posts) read, HTTP 200: no King or official reply, no lock or resolved notice, newest visible post still 31 Aug 2015; pages 2-3 not fetched.",
-      "lastChecked": "2026-12-01"
+      "replyNote": "Page 1 (about 15 of 33 posts) read, HTTP 200: no King or official reply, no lock or resolved notice, newest visible post still 31 Aug 2015; pages 2-3 not fetched.",
+      "lastChecked": "2026-12-09"
     },
     {
       "url": "https://www.speed-talk.com/forum/viewtopic.php?t=68038",
       "firstSeen": "2026-08-02",
       "source": "speed-talk.com",
       "replyStatus": "king-replied",
-      "replyNote": "The kingbearings reply of 4 Aug 2026 is still live, thread open with no lock; 18 posts, page 1 ends on the King reply and the 3 posts on page 2 were not read.",
-      "lastChecked": "2026-12-01"
+      "replyNote": "The kingbearings reply of 4 Aug 2026 is still live, thread open with Post Reply available; 18 posts, page 2 (3 posts) not read.",
+      "lastChecked": "2026-12-09"
     },
     {
       "url": "https://www.e90post.com/forums/showthread.php?t=1550150",
@@ -93,9 +93,9 @@
       "url": "https://www.forbbodiesonly.com/moparforum/threads/king-bearings-quality.192421/",
       "firstSeen": "2026-08-12",
       "source": "forbbodiesonly.com",
-      "replyStatus": "king-replied",
-      "replyNote": "The kingbearings reply (post #17, 12 Aug 2026) is still live, thread open and not locked, newest post unchanged at #20 on 19 Sep 2026.",
-      "lastChecked": "2026-12-01"
+      "replyStatus": "unreachable",
+      "replyNote": "Returned HTTP 403 Forbidden this time; the kingbearings reply (post #17) seen on 2026-12-01 could not be re-confirmed, no evidence it was removed.",
+      "lastChecked": "2026-12-09"
     },
     {
       "url": "https://honda-tech.com/forums/all-motor-naturally-aspirated-44/king-main-rod-bearings-3171210/",
