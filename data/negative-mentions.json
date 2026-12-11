@@ -1,24 +1,12 @@
 {
-  "lastScanned": "2026-12-10T05:32:51Z",
+  "lastScanned": "2026-12-11T05:32:48Z",
   "newCount": 0,
   "mentions": [
-    {
-      "date": "2026-05-22",
-      "source": "oilburners.net",
-      "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: poster says King main thrust bearings made since 2024 (and Engine Tech 7.3 IDI mains he says are repackaged King) measured out of spec on free spread, and a machinist advised returning them. Poster concedes many may have used them without consequence.",
-      "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "high",
-      "isNew": false,
-      "replyStatus": "no-reply",
-      "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
-      "lastChecked": "2026-12-10"
-    },
     {
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Nissan VG30DETT builder reports King main bearings 2 and 3 failed prematurely with 1 and 4 showing wear; says King was contacted and is awaiting a reply.",
+      "snippet": "Nissan VG30DETT owner reports King XP main bearings failing early: cap-side bearings 2 and 3 failed, 1 and 4 worn. Owner says King was contacted and a reply is awaited. Single credible complaint, unresolved.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -28,21 +16,21 @@
     },
     {
       "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "King main bearings problems (Ford flathead / blower engine)",
-      "snippet": "A builder reports a mis-sized King bearing in a set and says King bearings have repeatedly been unsatisfactory for him; another member calls it bad luck and reports the engine later ran well on the dyno.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "source": "oilburners.net",
+      "title": "WARNING about King Main Thrust Bearings",
+      "snippet": "Buyer-warning thread: a poster says a machinist judged a set of King main thrust bearings made since 2024 out of spec on free spread, while noting it may not cause problems in practice. One report, second-hand.",
+      "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "First reply check returned HTTP 403 Forbidden; post content not read.",
-      "lastChecked": "2026-12-05"
+      "replyStatus": "no-reply",
+      "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
+      "lastChecked": "2026-12-10"
     },
     {
       "date": "Unknown",
       "source": "dsmtuners.com",
-      "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Availability complaint: vendor says King 6-bolt DSM bearings are effectively discontinued though not officially, and calls King's production 'just odd'. Supply criticism, not a quality defect.",
+      "title": "Just call it what it is, King bearings are no longer an option",
+      "snippet": "Thread says King's 6-bolt DSM bearings are effectively unavailable; a supplier-affiliated poster pushes back that production is just irregular. Availability complaint, not a defect report, and contested.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
