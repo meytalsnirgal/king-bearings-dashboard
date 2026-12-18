@@ -23,7 +23,7 @@
       "source": "oilburners.net",
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-18"
     },
     {
       "url": "https://www.460ford.com/forum/37-engine-tech/107388-king-bearing-failures.html",
@@ -103,7 +103,7 @@
       "source": "honda-tech.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-18"
     },
     {
       "url": "https://www.speed-talk.com/forum/viewtopic.php?t=50776",
@@ -153,7 +153,7 @@
       "source": "e90post.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; the kingbearings reply in post #22 seen on 2026-11-24 could not be re-confirmed, no evidence it was removed.",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-18"
     },
     {
       "url": "https://www.m3post.com/forums/showthread.php?t=1899931",

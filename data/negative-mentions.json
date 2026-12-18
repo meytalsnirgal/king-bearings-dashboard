@@ -1,24 +1,24 @@
 {
-  "lastScanned": "2026-12-17T05:32:43Z",
+  "lastScanned": "2026-12-18T05:32:40Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Explicit buyer-warning thread: poster says a technician found King main thrust bearings made since 2024 have free spread out of spec and advises returning them, while noting many have used them without problems.",
+      "snippet": "Buyer-warning thread: a poster relays a builder's claim that King main thrust bearings made since 2024 are out of spec on free spread and suggests returning them, while noting it may not cause problems in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "medium",
+      "severity": "high",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
-      "lastChecked": "2026-12-10"
+      "lastChecked": "2026-12-18"
     },
     {
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Nissan VG30DETT owner reports cap-side main bearings 2 and 3 failed on King XP M4104STDX mains; single anecdote, root cause (bearing vs installation) not established.",
+      "snippet": "A VG30DETT owner reports cap-side main bearings 2 and 3 failed on teardown, naming them as King XP M4104STDX; cause (part vs. install) not established.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -29,8 +29,8 @@
     {
       "date": "Unknown",
       "source": "dsmtuners.com",
-      "title": "Just call it what it is - King Bearings are no longer an option",
-      "snippet": "Availability complaint: a supplier says King bearings are effectively discontinued for the platform; another member disputes it as odd production timing. About supply, not quality.",
+      "title": "Just call it what it is: King bearings are no longer an option",
+      "snippet": "A supplier post says King bearings for 6-bolt engines are effectively unavailable despite not being officially discontinued, citing odd production. An availability complaint, not a quality one.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
