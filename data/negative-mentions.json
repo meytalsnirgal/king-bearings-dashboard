@@ -1,12 +1,12 @@
 {
-  "lastScanned": "2026-12-18T05:32:40Z",
+  "lastScanned": "2026-12-19T05:32:51Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: a poster relays a builder's claim that King main thrust bearings made since 2024 are out of spec on free spread and suggests returning them, while noting it may not cause problems in practice.",
+      "snippet": "Explicit warning thread: a builder says King main thrust bearings made since 2024 may have a free-spread problem; a machinist judged his bearing out of spec and advised returning it. Poster notes many may have used them without issue.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "high",
       "isNew": false,
@@ -18,7 +18,7 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "A VG30DETT owner reports cap-side main bearings 2 and 3 failed on teardown, naming them as King XP M4104STDX; cause (part vs. install) not established.",
+      "snippet": "VG30DETT build with King XP M4104STDX mains: cap-side main bearings 2 and 3 failed, 1 and 4 showed wear. Single builder report; cause not stated in the snippet.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -30,7 +30,7 @@
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "A supplier post says King bearings for 6-bolt engines are effectively unavailable despite not being officially discontinued, citing odd production. An availability complaint, not a quality one.",
+      "snippet": "Critical title, but the snippet shows it is about availability (6-bolt sets effectively discontinued / irregular production), not quality; a commenter says the first post looks AI-generated.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,

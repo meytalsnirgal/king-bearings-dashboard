@@ -135,7 +135,7 @@
       "source": "theamcforum.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; thread content still never read.",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-19"
     },
     {
       "url": "https://board.moparts.org/ubbthreads/ubbthreads.php/topics/2182865/king-bearings-problem.html",
@@ -161,7 +161,7 @@
       "source": "m3post.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; thread content not read.",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-19"
     },
     {
       "url": "https://www.yellowbullet.com/threads/king-bearings.2600679/",
@@ -169,7 +169,7 @@
       "source": "yellowbullet.com",
       "replyStatus": "unreachable",
       "replyNote": "Still 307-redirects to the tollbit.yellowbullet.com mirror; redirect not followed, thread not read.",
-      "lastChecked": "2026-12-11"
+      "lastChecked": "2026-12-19"
     },
     {
       "url": "https://forums.nasioc.com/forums/showthread.php?t=2839777",
