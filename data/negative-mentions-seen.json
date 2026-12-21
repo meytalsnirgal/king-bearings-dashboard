@@ -39,7 +39,7 @@
       "source": "racingjunk.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; thread content still never read.",
-      "lastChecked": "2026-12-13"
+      "lastChecked": "2026-12-21"
     },
     {
       "url": "https://www.speed-talk.com/forum/viewtopic.php?t=44264",
@@ -185,7 +185,7 @@
       "source": "hpacademy.com",
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 4 posts, none from King or an official rep (OP still says King contacted, awaiting reply); not locked or resolved.",
-      "lastChecked": "2026-12-13"
+      "lastChecked": "2026-12-21"
     },
     {
       "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
@@ -193,7 +193,7 @@
       "source": "jalopyjournal.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
-      "lastChecked": "2026-12-13"
+      "lastChecked": "2026-12-21"
     }
   ]
 }

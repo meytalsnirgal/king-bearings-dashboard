@@ -1,14 +1,14 @@
 {
-  "lastScanned": "2026-12-20T05:32:53Z",
+  "lastScanned": "2026-12-21T05:32:44Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: a user says a machinist found the free spread on his 2024-made King main thrust bearing out of spec and advised returning it; the poster concedes many have likely used them without problems.",
+      "snippet": "Buyer-warning thread: poster says a machinist judged King main thrust bearings made since 2024 out of spec on free spread and advised sending them back; the poster himself hedges that it may not matter in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "high",
+      "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
@@ -18,37 +18,37 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Premature main bearing failure on a Nissan VG30DETT running King XP main bearings: two of four caps failed and the other two show wear. Single credible failure report, cause not established.",
+      "snippet": "Builder reports King XP main bearings 2 and 3 failed prematurely on a Nissan VG30DETT (1 and 4 worn); no root cause stated, OP says King was contacted and is awaiting a reply.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 4 posts, none from King or an official rep (OP still says King contacted, awaiting reply); not locked or resolved.",
-      "lastChecked": "2026-12-13"
-    },
-    {
-      "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "King bearings in a blown engine (Jalopy Journal post)",
-      "snippet": "An owner running King bearings in a blown engine reports bad luck and asks whether problems are widespread; another poster says King bearings are not good every time, though many racers use them for the price.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "medium",
-      "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
-      "lastChecked": "2026-12-13"
+      "lastChecked": "2026-12-21"
     },
     {
       "date": "Unknown",
       "source": "dsmtuners.com",
-      "title": "Just call it what it is - King Bearings are no longer an option",
-      "snippet": "Availability complaint claiming King bearings for the platform are effectively discontinued; a reply disputes it ('King just has odd production') and another suspects the opening post was AI-written.",
+      "title": "Just call it what it is: King bearings are no longer an option",
+      "snippet": "Availability complaint: post claims King 6-bolt bearings are effectively discontinued; another reply disputes it and a commenter says the post reads as AI-written.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
       "lastChecked": "2026-12-15"
+    },
+    {
+      "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "jalopyjournal.com forum post",
+      "snippet": "One owner says they had bad luck with King bearings ('Everytime those King bearings are not good'); others in the thread say racers use them and King has a good reputation.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "low",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
+      "lastChecked": "2026-12-21"
     }
   ]
 }
