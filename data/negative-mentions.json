@@ -1,24 +1,12 @@
 {
-  "lastScanned": "2026-12-21T05:32:44Z",
+  "lastScanned": "2026-12-22T05:32:42Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
-      "source": "oilburners.net",
-      "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Buyer-warning thread: poster says a machinist judged King main thrust bearings made since 2024 out of spec on free spread and advised sending them back; the poster himself hedges that it may not matter in practice.",
-      "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
-      "severity": "medium",
-      "isNew": false,
-      "replyStatus": "no-reply",
-      "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
-      "lastChecked": "2026-12-18"
-    },
-    {
-      "date": "Unknown",
       "source": "hpacademy.com",
       "title": "vg30 premature bearing failure help",
-      "snippet": "Builder reports King XP main bearings 2 and 3 failed prematurely on a Nissan VG30DETT (1 and 4 worn); no root cause stated, OP says King was contacted and is awaiting a reply.",
+      "snippet": "Builder reports two cap-side King XP main bearings (M4104STDX) failed in a Nissan VG30DETT, with two more showing wear; no root cause established in the thread.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -28,27 +16,39 @@
     },
     {
       "date": "Unknown",
-      "source": "dsmtuners.com",
-      "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Availability complaint: post claims King 6-bolt bearings are effectively discontinued; another reply disputes it and a commenter says the post reads as AI-written.",
-      "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
-      "severity": "low",
+      "source": "oilburners.net",
+      "title": "WARNING about King Main Thrust Bearings",
+      "snippet": "Poster warns that King main thrust bearings made since 2024 may be out of spec on free spread, per his machinist; he concedes many have used them without issue.",
+      "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
+      "severity": "medium",
       "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
-      "lastChecked": "2026-12-15"
+      "replyStatus": "no-reply",
+      "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
+      "lastChecked": "2026-12-18"
     },
     {
       "date": "Unknown",
       "source": "jalopyjournal.com",
-      "title": "jalopyjournal.com forum post",
-      "snippet": "One owner says they had bad luck with King bearings ('Everytime those King bearings are not good'); others in the thread say racers use them and King has a good reputation.",
+      "title": "Jalopy Journal forum post on King bearings",
+      "snippet": "A racer reports bad luck with King bearings in a blower engine before fixing the issue; another poster asks whether such experiences are bad luck or widespread. Mixed thread.",
       "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
       "severity": "low",
       "isNew": false,
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
       "lastChecked": "2026-12-21"
+    },
+    {
+      "date": "Unknown",
+      "source": "dsmtuners.com",
+      "title": "Just call it what it is: King bearings are no longer an option",
+      "snippet": "Complaint that King bearings are effectively unavailable for 6-bolt DSM engines; a supplier replies they are not discontinued, just odd production. Availability, not quality.",
+      "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
+      "severity": "low",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
+      "lastChecked": "2026-12-15"
     }
   ]
 }
