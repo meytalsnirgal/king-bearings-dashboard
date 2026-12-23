@@ -1,5 +1,5 @@
 {
-  "lastScanned": "2026-12-22T05:32:42Z",
+  "lastScanned": "2026-12-23T05:32:47Z",
   "newCount": 0,
   "mentions": [
     {
@@ -18,7 +18,7 @@
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Poster warns that King main thrust bearings made since 2024 may be out of spec on free spread, per his machinist; he concedes many have used them without issue.",
+      "snippet": "Poster warns that 2024-era King main thrust bearings are out of spec on free spread and says a technician they consulted would not use them; the same post says it may not cause problems in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
@@ -42,13 +42,13 @@
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Complaint that King bearings are effectively unavailable for 6-bolt DSM engines; a supplier replies they are not discontinued, just odd production. Availability, not quality.",
+      "snippet": "Complaint that King bearings are effectively unavailable for 6-bolt DSM engines; another poster says King just has odd production. Availability, not quality.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
-      "lastChecked": "2026-12-15"
+      "lastChecked": "2026-12-23"
     }
   ]
 }
