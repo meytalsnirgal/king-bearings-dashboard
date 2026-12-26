@@ -1,12 +1,12 @@
 {
-  "lastScanned": "2026-12-25T05:33:00Z",
+  "lastScanned": "2026-12-26T05:32:48Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Poster warns that King main thrust bearings produced since 2024 may be out of spec on free spread, and says their machinist advised returning them. The poster also notes it may not cause a problem in practice.",
+      "snippet": "Poster warns that King main thrust bearings produced since 2024 may have an issue with the free spread spec, after consulting a builder. The poster also notes it may not be a problem in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
@@ -16,9 +16,21 @@
     },
     {
       "date": "Unknown",
+      "source": "hpacademy.com",
+      "title": "VG30 premature bearing failure help",
+      "snippet": "Poster reports a Nissan VG30DETT engine with King main bearings where cap-side bearings 2 and 3 failed and 1 and 4 showed wear. The search result gives no cause and does not establish that the bearings were at fault.",
+      "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
+      "severity": "medium",
+      "isNew": false,
+      "replyStatus": "no-reply",
+      "replyNote": "Read successfully (HTTP 200): still 4 posts, none from King or an official rep (OP still says King contacted, awaiting reply); not locked or resolved.",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "date": "Unknown",
       "source": "jalopyjournal.com",
       "title": "Jalopy Journal forum post on King bearings",
-      "snippet": "A Ford flathead builder describes repeated problems with King main bearings, including a set containing a wrong-size bearing, and asks if it is bad luck or widespread. Other posters report using King without trouble.",
+      "snippet": "A post on a Ford flathead forum reports a vacuum-packed King bearing set that contained one undersized bearing.",
       "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
       "severity": "low",
       "isNew": false,
@@ -30,7 +42,7 @@
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "Complaint that King bearings are effectively unavailable for 6-bolt DSM engines, with a comment that King has odd production and they may come back. Availability, not quality.",
+      "snippet": "A vendor says King bearings for 6-bolt DSM engines are not technically discontinued, but that King has odd production. The complaint is about availability, not quality.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,

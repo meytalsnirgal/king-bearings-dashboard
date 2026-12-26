@@ -47,15 +47,15 @@
       "source": "speed-talk.com",
       "replyStatus": "no-reply",
       "replyNote": "Page 1 read (HTTP 200): 33 posts, no King or official reply, not locked or resolved, newest visible post still 31 Aug 2015; pages 2-3 not fetched.",
-      "lastChecked": "2026-12-17"
+      "lastChecked": "2026-12-26"
     },
     {
       "url": "https://www.speed-talk.com/forum/viewtopic.php?t=68038",
       "firstSeen": "2026-08-02",
       "source": "speed-talk.com",
       "replyStatus": "king-replied",
-      "replyNote": "The kingbearings reply of 4 Aug 2026 is still live (HTTP 200), thread open with Post Reply available; 18 posts, page 2 (3 posts) not read.",
-      "lastChecked": "2026-12-17"
+      "replyNote": "The kingbearings reply of 4 Aug 2026 is still live (HTTP 200), thread not locked; 18 posts, page 2 (3 posts) not read.",
+      "lastChecked": "2026-12-26"
     },
     {
       "url": "https://www.e90post.com/forums/showthread.php?t=1550150",
@@ -95,7 +95,7 @@
       "source": "forbbodiesonly.com",
       "replyStatus": "unreachable",
       "replyNote": "Returned HTTP 403 Forbidden again; the kingbearings reply (post #17) seen on 2026-12-01 could not be re-confirmed, no evidence it was removed.",
-      "lastChecked": "2026-12-17"
+      "lastChecked": "2026-12-26"
     },
     {
       "url": "https://honda-tech.com/forums/all-motor-naturally-aspirated-44/king-main-rod-bearings-3171210/",
