@@ -1,54 +1,30 @@
 {
-  "lastScanned": "2026-12-26T05:32:48Z",
+  "lastScanned": "2026-12-27T05:33:04Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Poster warns that King main thrust bearings produced since 2024 may have an issue with the free spread spec, after consulting a builder. The poster also notes it may not be a problem in practice.",
+      "snippet": "Poster warns that a 2024 King main bearing was judged out of spec on free spread after a mechanic looked at it. The poster also notes it may not be a problem in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
-      "lastChecked": "2026-12-18"
+      "lastChecked": "2026-12-27"
     },
     {
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "VG30 premature bearing failure help",
-      "snippet": "Poster reports a Nissan VG30DETT engine with King main bearings where cap-side bearings 2 and 3 failed and 1 and 4 showed wear. The search result gives no cause and does not establish that the bearings were at fault.",
+      "snippet": "Poster reports premature bearing failure in a Nissan VG30DETT with King XP main bearings: cap-side mains 2 and 3 failed, 1 and 4 showed wear. The search result gives no root cause and does not establish that the bearings were at fault.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 4 posts, none from King or an official rep (OP still says King contacted, awaiting reply); not locked or resolved.",
       "lastChecked": "2026-12-21"
-    },
-    {
-      "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "Jalopy Journal forum post on King bearings",
-      "snippet": "A post on a Ford flathead forum reports a vacuum-packed King bearing set that contained one undersized bearing.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "low",
-      "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
-      "lastChecked": "2026-12-21"
-    },
-    {
-      "date": "Unknown",
-      "source": "dsmtuners.com",
-      "title": "Just call it what it is: King bearings are no longer an option",
-      "snippet": "A vendor says King bearings for 6-bolt DSM engines are not technically discontinued, but that King has odd production. The complaint is about availability, not quality.",
-      "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
-      "severity": "low",
-      "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "Returned HTTP 403 Forbidden again, same as every prior check; thread content still never read.",
-      "lastChecked": "2026-12-23"
     }
   ]
 }
