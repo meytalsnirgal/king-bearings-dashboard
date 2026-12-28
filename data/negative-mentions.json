@@ -1,12 +1,12 @@
 {
-  "lastScanned": "2026-12-27T05:33:04Z",
+  "lastScanned": "2026-12-28T05:32:52Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Poster warns that a 2024 King main bearing was judged out of spec on free spread after a mechanic looked at it. The poster also notes it may not be a problem in practice.",
+      "snippet": "Poster warns about King main thrust bearings produced since 2024; their engine builder said the free spread spec is the issue. The poster also notes it may not be a problem in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
@@ -18,12 +18,24 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "VG30 premature bearing failure help",
-      "snippet": "Poster reports premature bearing failure in a Nissan VG30DETT with King XP main bearings: cap-side mains 2 and 3 failed, 1 and 4 showed wear. The search result gives no root cause and does not establish that the bearings were at fault.",
+      "snippet": "Poster reports premature bearing failure in a Nissan VG30DETT with King XP bearings: cap-side mains 2 and 3 were found failed on teardown. The search result gives no root cause and does not establish that the bearings were at fault.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 4 posts, none from King or an official rep (OP still says King contacted, awaiting reply); not locked or resolved.",
+      "lastChecked": "2026-12-21"
+    },
+    {
+      "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "King flathead main bearings (post title not shown in search result)",
+      "snippet": "Builder fitting 0.020 undersize King main bearings in a blower engine reports one bearing in the set was the wrong undersize, and asks whether it was bad luck or a wider problem.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "medium",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
       "lastChecked": "2026-12-21"
     }
   ]
