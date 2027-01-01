@@ -1,12 +1,12 @@
 {
-  "lastScanned": "2026-12-31T05:32:58Z",
+  "lastScanned": "2027-01-01T05:32:50Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Poster warns that King main thrust bearings produced since 2024 are out of spec on free spread, after being told the one they received was out of spec. The poster also notes it may not cause problems in practice.",
+      "snippet": "Poster warns that King main thrust bearings made since 2024 have an out-of-spec free spread, and says their engine builder advised returning them. The poster also notes many people may have used them without problems.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
@@ -18,7 +18,7 @@
       "date": "Unknown",
       "source": "hpacademy.com",
       "title": "VG30 premature bearing failure help",
-      "snippet": "Poster reports premature failure of two cap-side main bearings in a Nissan VG30DETT with King XP M4104STDX mains; the other two showed wear. The search result does not establish a root cause.",
+      "snippet": "Poster reports failure of cap-side main bearings 2 and 3 in a Nissan VG30DETT with King XP M4104STDX mains; 1 and 4 showed wear. The search result does not establish a cause.",
       "url": "https://hpacademy.com/forum/general-engine-building-discussion/show/vg30-premature-bearing-failure-help",
       "severity": "medium",
       "isNew": false,
@@ -42,7 +42,7 @@
       "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is, King bearings are no longer an option",
-      "snippet": "A vendor says King bearings for 6-bolt engines are effectively discontinued, though King may just have irregular production. This is an availability complaint, not a defect report.",
+      "snippet": "A vendor says King bearings are effectively, though not technically, discontinued, and adds that King just has odd production. This is an availability complaint, not a defect report.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
