@@ -1,18 +1,30 @@
 {
-  "lastScanned": "2027-01-01T05:32:50Z",
+  "lastScanned": "2027-01-02T05:33:16Z",
   "newCount": 0,
   "mentions": [
     {
       "date": "Unknown",
       "source": "oilburners.net",
       "title": "WARNING about King Main Thrust Bearings",
-      "snippet": "Poster warns that King main thrust bearings made since 2024 have an out-of-spec free spread, and says their engine builder advised returning them. The poster also notes many people may have used them without problems.",
+      "snippet": "Poster warns that King main thrust bearings made since 2024 have an out-of-spec free spread, and says a builder they consulted suggested returning one. The poster also says the problem may not show up in practice.",
       "url": "https://www.oilburners.net/threads/warning-about-king-main-thrust-bearings.94987/",
       "severity": "medium",
       "isNew": false,
       "replyStatus": "no-reply",
       "replyNote": "Read successfully (HTTP 200): still 10 posts, newest still 3 Jun 2026, no King or official reply, not locked or resolved.",
       "lastChecked": "2026-12-27"
+    },
+    {
+      "date": "Unknown",
+      "source": "jalopyjournal.com",
+      "title": "King bearings post (title not shown in search result)",
+      "snippet": "Ford flathead owner reports repeated problems with King main bearings, including an undersize bearing mislabeled in a vacuum-packed set, and asks whether it is bad luck or a wider problem.",
+      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
+      "severity": "medium",
+      "isNew": false,
+      "replyStatus": "unreachable",
+      "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
+      "lastChecked": "2026-12-30"
     },
     {
       "date": "Unknown",
@@ -28,21 +40,9 @@
     },
     {
       "date": "Unknown",
-      "source": "jalopyjournal.com",
-      "title": "King bearings post (title not shown in search result)",
-      "snippet": "Owner reports bad luck with King bearings and the thread asks whether such problems are isolated or widespread. Text is from the 30 Dec 2026 scan; today's search returned the link without a snippet.",
-      "url": "https://www.jalopyjournal.com/forum/posts/13939314/",
-      "severity": "medium",
-      "isNew": false,
-      "replyStatus": "unreachable",
-      "replyNote": "Returned HTTP 403 Forbidden again; post content not read.",
-      "lastChecked": "2026-12-30"
-    },
-    {
-      "date": "Unknown",
       "source": "dsmtuners.com",
       "title": "Just call it what it is, King bearings are no longer an option",
-      "snippet": "A vendor says King bearings are effectively, though not technically, discontinued, and adds that King just has odd production. This is an availability complaint, not a defect report.",
+      "snippet": "A supplier says King bearings are effectively, though not technically, discontinued; another poster says they may return because King just has odd production. This is an availability complaint, not a defect report.",
       "url": "https://www.dsmtuners.com/threads/just-call-it-what-it-is-king-bearings-are-no-longer-an-option.547423/",
       "severity": "low",
       "isNew": false,
